@@ -1,0 +1,251 @@
+/* ==============================
+   HOME PAGE DESIGN
+============================== */
+
+/* HERO SECTION */
+.hero {
+    min-height: 550px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.75),
+        rgba(0, 0, 0, 0.75)
+    ), url("../restaurant/images/restaurant.png");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 55px;
+    color: white;
+    margin: 20px 0;
+}
+
+.hero-content p {
+    color: white;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.section-label {
+    color: #d9a51b;
+    letter-spacing: 5px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.btn.primary {
+    background: #e5ad19;
+    color: white;
+}
+
+.btn.secondary {
+    background: transparent;
+    color: white;
+    border: 1px solid white;
+}
+
+.btn:hover {
+    background: #bd8c0d;
+    color: white;
+}
+
+
+/* ABOUT PREVIEW SECTION */
+.about-preview {
+    background: #f8f6f0;
+    padding: 90px 12%;
+    text-align: center;
+}
+
+.about-preview h2 {
+    font-size: 36px;
+    margin: 25px 0;
+    color: #222;
+}
+
+.about-preview p {
+    font-size: 17px;
+    line-height: 1.9;
+    color: #555;
+    max-width: 850px;
+    margin: 15px auto;
+}
+
+.text-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #bd8c0d;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+/* FEATURED DISHES */
+.featured {
+    background: #ffffff;
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.featured h2 {
+    font-size: 36px;
+    margin: 25px 0 45px;
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.featured-card {
+    background: #faf8f3;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.featured-card:hover {
+    transform: translateY(-8px);
+}
+
+.featured-image {
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+.featured-card h3 {
+    font-size: 23px;
+    color: #222;
+}
+
+.featured-card p {
+    color: #666;
+    line-height: 1.7;
+}
+
+
+/* RESERVATION CTA SECTION */
+.cta {
+    background: #30231c;
+    padding: 90px 20px;
+    text-align: center;
+}
+
+.cta h2 {
+    color: white;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.cta p {
+    color: white;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.cta .btn.primary {
+    background: #e5ad19;
+    color: white;
+    padding: 16px 35px;
+    border-radius: 4px;
+}
+
+
+/* FOOTER */
+footer {
+    background: #000000;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+footer h3 {
+    color: white;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: white;
+    line-height: 1.8;
+    text-align: center;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .featured-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-preview {
+        padding: 60px 20px;
+    }
+
+    .about-preview h2,
+    .featured h2,
+    .cta h2 {
+        font-size: 28px;
+    }
+}
+
+/* KEEP ORIGINAL DARK HERO BACKGROUND */
+.hero {
+    background-color: #111111;
+    background-image: none;
+}
+
+/* HERO BACKGROUND IMAGE WITH DARK OVERLAY */
+.hero {
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.65),
+            rgba(0, 0, 0, 0.65)
+        ),
+        url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}

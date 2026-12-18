@@ -1,0 +1,48 @@
+{% extends "restaurant/base.html" %}
+
+{% block title %}
+Reservation Confirmed | Fumbi's Restaurant
+{% endblock %}
+
+{% block content %}
+
+<section class="success-section">
+
+    <div class="success-card">
+
+        <div class="success-icon">
+            ✓
+        </div>
+
+        <p class="section-label">
+            RESERVATION RECEIVED
+        </p>
+
+        <h1>Thank You!</h1>
+
+        <p class="success-message">
+            Your reservation request has been received successfully.
+        </p>
+
+        <p>
+            We look forward to welcoming you to
+            Fumbi's Restaurant.
+        </p>
+
+        <div class="success-buttons">
+
+            <a href="{% url 'home' %}" class="btn primary">
+                Back to Home
+            </a>
+
+            <a href="{% url 'menu' %}" class="btn secondary">
+                View Our Menu
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

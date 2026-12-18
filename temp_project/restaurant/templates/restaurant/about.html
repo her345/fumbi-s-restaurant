@@ -1,0 +1,152 @@
+{% extends "restaurant/base.html" %}
+
+{% block title %}
+About Us | Fumbi's Restaurant
+{% endblock %}
+
+{% block content %}
+
+<!-- About Hero -->
+<section class="about-hero">
+
+    <div>
+        <p class="section-label">OUR STORY</p>
+
+        <h1>About Fumbi's</h1>
+
+        <p>
+            Good food. Warm hospitality. Memorable moments.
+        </p>
+    </div>
+
+</section>
+
+
+<!-- Our Story -->
+<section class="about-story">
+
+    <div class="about-story-text">
+
+        <p class="section-label">WELCOME TO FUMBI'S</p>
+
+        <h2>A Place Where Food Brings People Together</h2>
+
+        <p>
+            Fumbi's Restaurant was created from a simple love
+            of good food and the joy of bringing people together.
+        </p>
+
+        <p>
+            We believe every meal should be an experience.
+            From the moment you walk through our doors, our
+            goal is to make you feel welcome, comfortable and
+            at home.
+        </p>
+
+        <p>
+            Our kitchen combines traditional Nigerian flavors
+            with modern culinary ideas, creating dishes that
+            are familiar, exciting and full of flavor.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- Our Philosophy -->
+<section class="philosophy">
+
+    <p class="section-label">WHAT WE BELIEVE</p>
+
+    <h2>Our Philosophy</h2>
+
+    <div class="values-container">
+
+        <div class="value-card">
+
+            <div class="value-icon">🍴</div>
+
+            <h3>Quality Food</h3>
+
+            <p>
+                We carefully select fresh ingredients and
+                prepare every dish with attention to detail.
+            </p>
+
+        </div>
+
+
+        <div class="value-card">
+
+            <div class="value-icon">❤️</div>
+
+            <h3>Warm Hospitality</h3>
+
+            <p>
+                Every guest deserves to feel welcomed,
+                respected and valued.
+            </p>
+
+        </div>
+
+
+        <div class="value-card">
+
+            <div class="value-icon">✨</div>
+
+            <h3>Great Experiences</h3>
+
+            <p>
+                We want every visit to leave you with a
+                reason to come back.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Chef Section -->
+<section class="chef-section">
+
+    <div class="chef-content">
+
+        <p class="section-label">FROM OUR KITCHEN</p>
+
+        <h2>Passion Behind Every Plate</h2>
+
+        <p>
+            Our kitchen team brings passion, creativity and
+            experience to every dish that leaves the kitchen.
+        </p>
+
+        <p>
+            Whether you're enjoying a traditional favorite or
+            trying something new, every plate is prepared with
+            care.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- CTA -->
+<section class="cta">
+
+    <h2>Come Dine With Us</h2>
+
+    <p>
+        We'd love to welcome you to Fumbi's Restaurant.
+    </p>
+
+    <a href="{% url 'reservation' %}" class="btn primary">
+        Reserve a Table
+    </a>
+
+</section>
+
+{% endblock %}

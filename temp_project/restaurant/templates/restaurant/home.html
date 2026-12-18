@@ -1,0 +1,211 @@
+{% extends "restaurant/base.html" %}
+
+{% block title %}
+Home | Fumbi's Restaurant
+{% endblock %}
+
+{% block content %}
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-content">
+        <p class="section-label">WELCOME TO FUMBI'S</p>
+
+        <h1>Fumbi's Restaurant</h1>
+
+        <p>
+            Delicious food, beautiful moments, and unforgettable
+            dining experiences. Discover the perfect place to enjoy
+            wonderful meals with family and friends.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="{% url 'menu' %}" class="btn primary">
+                View Our Menu
+            </a>
+
+            <a href="{% url 'reservation' %}" class="btn secondary">
+                Book a Table
+            </a>
+        </div>
+    </div>
+</section>
+
+
+<!-- ABOUT SECTION -->
+<section class="about-preview">
+
+    <p class="section-label">OUR STORY</p>
+
+    <h2>A Place Where Food Brings People Together</h2>
+
+    <p>
+        Fumbi's Restaurant was created from a simple love of good
+        food and the joy of bringing people together.
+    </p>
+
+    <p>
+        We believe every meal should be an experience. From the
+        moment you walk through our doors, our goal is to make
+        you feel welcome, comfortable and at home.
+    </p>
+
+    <p>
+        Our kitchen combines traditional Nigerian flavors with
+        modern culinary ideas, creating dishes that are familiar,
+        exciting and full of flavor.
+    </p>
+
+    <a href="{% url 'about' %}" class="text-link">
+        Discover Our Story →
+    </a>
+
+</section>
+
+
+<!-- PHILOSOPHY SECTION -->
+<section class="philosophy">
+
+    <p class="section-label">WHAT WE BELIEVE</p>
+
+    <h2>Our Philosophy</h2>
+
+    <div class="philosophy-container">
+
+        <div class="philosophy-card">
+            <div class="philosophy-icon">🍽️</div>
+            <h3>Quality Food</h3>
+            <p>
+                We prepare every meal using carefully selected
+                ingredients and fresh produce to give you
+                exceptional flavors.
+            </p>
+        </div>
+
+        <div class="philosophy-card">
+            <div class="philosophy-icon">❤️</div>
+            <h3>Warm Hospitality</h3>
+            <p>
+                Every guest is special to us. We believe in
+                creating a welcoming atmosphere where everyone
+                feels at home.
+            </p>
+        </div>
+
+        <div class="philosophy-card">
+            <div class="philosophy-icon">✨</div>
+            <h3>Great Experience</h3>
+            <p>
+                From the food to the atmosphere, we make every
+                visit memorable and every moment special.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FEATURED DISHES -->
+<section class="featured">
+
+    <p class="section-label">FROM OUR KITCHEN</p>
+
+    <h2>Featured Dishes</h2>
+
+    <p class="featured-intro">
+        Discover some of our delicious specialties,
+        freshly prepared with love.
+    </p>
+
+    <div class="featured-grid">
+
+        <div class="featured-card">
+            <div class="featured-image">🍛</div>
+
+            <h3>Jollof Rice</h3>
+
+            <p>
+                Our delicious signature Nigerian jollof rice,
+                prepared with rich traditional flavors.
+            </p>
+        </div>
+
+        <div class="featured-card">
+            <div class="featured-image">🍗</div>
+
+            <h3>Grilled Chicken</h3>
+
+            <p>
+                Tender chicken grilled to perfection
+                with our special seasoning.
+            </p>
+        </div>
+
+        <div class="featured-card">
+            <div class="featured-image">🐟</div>
+
+            <h3>Grilled Fish</h3>
+
+            <p>
+                Fresh fish grilled with delicious spices
+                for a wonderful dining experience.
+            </p>
+        </div>
+
+    </div>
+
+    <a href="{% url 'menu' %}" class="btn primary featured-button">
+        Explore Full Menu
+    </a>
+
+</section>
+
+
+<!-- RESTAURANT STORY -->
+<section class="passion-section">
+
+    <div class="passion-content">
+
+        <p class="section-label">FROM OUR KITCHEN</p>
+
+        <h2>Passion Behind Every Plate</h2>
+
+        <p>
+            Our kitchen team brings passion, creativity and
+            experience to every dish that leaves our kitchen.
+            Every ingredient is carefully selected, every
+            recipe thoughtfully prepared, and every meal
+            made with love.
+        </p>
+
+        <p>
+            Whether you're enjoying a traditional favorite
+            or trying something new, every plate is prepared
+            with care.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- CALL TO ACTION -->
+<section class="cta">
+
+    <p class="section-label">YOUR TABLE IS WAITING</p>
+
+    <h2>Come Dine With Us</h2>
+
+    <p>
+        We'd love to welcome you to Fumbi's Restaurant.
+        Good food, great people and beautiful memories await.
+    </p>
+
+    <a href="{% url 'reservation' %}" class="btn primary">
+        Reserve a Table
+    </a>
+
+</section>
+
+{% endblock %}

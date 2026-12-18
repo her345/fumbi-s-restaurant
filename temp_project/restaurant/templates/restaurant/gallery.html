@@ -1,0 +1,91 @@
+{% extends "restaurant/base.html" %}
+
+{% block title %}
+Gallery | Fumbi's Restaurant
+{% endblock %}
+
+{% block content %}
+
+<!-- Gallery Hero -->
+<section class="gallery-hero">
+
+    <div>
+        <p class="section-label">A LOOK INSIDE</p>
+
+        <h1>Our Gallery</h1>
+
+        <p>
+            A taste of the food, atmosphere and moments
+            that make Fumbi's special.
+        </p>
+    </div>
+
+</section>
+
+
+<!-- Gallery -->
+<section class="gallery-section">
+
+    <p class="section-label">FUMBI'S RESTAURANT</p>
+
+    <h2>Food & Moments</h2>
+
+    <div class="gallery-grid">
+
+        <div class="gallery-item">
+            <img
+                src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+                alt="Delicious restaurant food">
+        </div>
+
+        <div class="gallery-item">
+            <img
+                src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80"
+                alt="Beautiful meal">
+        </div>
+
+        <div class="gallery-item">
+            <img
+                src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80"
+                alt="Restaurant interior">
+        </div>
+
+        <div class="gallery-item">
+            <img
+                src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=900&q=80"
+                alt="Restaurant dining area">
+        </div>
+
+        <div class="gallery-item">
+            <img
+                src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=80"
+                alt="Restaurant table">
+        </div>
+
+        <div class="gallery-item">
+            <img
+                src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=900&q=80"
+                alt="Restaurant atmosphere">
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CTA -->
+<section class="cta">
+
+    <h2>Come Experience Fumbi's</h2>
+
+    <p>
+        Great food tastes even better when shared.
+    </p>
+
+    <a href="{% url 'reservation' %}" class="btn primary">
+        Book a Table
+    </a>
+
+</section>
+
+{% endblock %}
